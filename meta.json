@@ -1,0 +1,18 @@
+{
+  "name": "Budget Planner",
+  "description": "A beautiful, mobile-first budget planner with glassmorphism UI, category tracking, and monthly goals.",
+  "tech": ["React", "TypeScript", "Vite"],
+  "visual": "Warm green gradient with glassmorphism cards, smooth animations, emoji category icons",
+  "mobileFirst": true,
+  "i18n": "en default, all strings in single object, RTL-ready with dir=auto",
+  "features": [
+    "Income/expense tracking",
+    "Running balance with color coding",
+    "Swipe-to-delete on mobile",
+    "CSS-only bar chart",
+    "Category and date range filtering",
+    "CSV export",
+    "localStorage persistence",
+    "Monthly budget goal with progress bar"
+  ]
+}
